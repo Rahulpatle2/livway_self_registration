@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "kiosk-app",
+    "slug": "kiosk-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-font",
+      "@react-native-community/datetimepicker",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow $(PRODUCT_NAME) to access your camera to scan Aadhaar QR codes"
+        }
+      ]
+    ],
+    "android": {
+      "package": "com.rahulpatle.kioskapp"
+    }
+  }
+}
